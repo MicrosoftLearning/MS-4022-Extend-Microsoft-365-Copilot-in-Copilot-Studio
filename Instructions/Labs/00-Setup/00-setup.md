@@ -14,7 +14,7 @@ lab:
 
 ## Power Platform Admin Center
 
-Before you start the lab exercises, you must create a development environment to work in.
+Before you start the lab exercises, you must create a Sandbox environment to work in.
 
 1. Open a web browser, navigate to `https://admin.powerplatform.microsoft.com/manage/environments`, and sign in using your credentials for this exercise.
 
@@ -34,7 +34,7 @@ Before you start the lab exercises, you must create a development environment to
 
 1. In the **Environments** page, select **+ New** to create a new environment with the following settings:
 
-   - **Type**: Developer
+   - **Type**: Sandbox
    - **Macro Region Geography**: North America
    - **Name**: *Your name*
    
@@ -43,12 +43,15 @@ Before you start the lab exercises, you must create a development environment to
 1. Expand **Change default settings** and configure the following:
    - **Environment group**: None
    - **Make this a Managed Environment**: No
-   - **Create on behalf**: No
+   - **Get new features early**: No
    - **Add a Dataverse data store?**: Yes
+   - **Pay-as-you-go with Azure?**: No
 
 1. Select **Next** and in the **Add Dataverse** section:
    - **Language**: English (United States)
    - **Currency**: USD ($)
+   - **Security group**: None
+   - **Enable Dynamics 365 apps?**: No
    - **Deploy sample apps and data?**: No
 
 1. Select **Save** and wait until the state of your environment is **Ready** (you can use the **Refresh** button to update the display).
@@ -60,7 +63,7 @@ Before you start the lab exercises, you must create a development environment to
 
 1. In a new browser tab, navigate to `https://copilotstudio.microsoft.com/` and sign in if prompted.
 
-1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Submit feedback to Microsoft** dialog, select **Submit** > **Done** to close it.
+1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Share feedback before opening the previous experience?** dialog, select **Skip feedback** to close it.
 
    > [!NOTE]  
    > If you experience issues loading Copilot Studio on your environment:
