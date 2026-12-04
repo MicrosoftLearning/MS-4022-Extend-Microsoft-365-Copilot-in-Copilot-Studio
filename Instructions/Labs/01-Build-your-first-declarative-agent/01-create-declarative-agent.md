@@ -143,7 +143,7 @@ Following the previous steps, you are currently in the **immersive** agent exper
 
 1. Select the **Product Support** agent from the **Agents** section of the left navigation pane.
 
-![Screenshot of the immersive experience with the Product Support agent in Microsoft Copilot.](../Media/product-support-immersive.png)
+   ![Screenshot of the immersive experience with the Product Support agent in Microsoft Copilot.](../Media/product-support-immersive.png)
 
    > [!NOTE]
    > If the **Product Support** agent is not displayed in the **Agents** section of the left navigation pane, select **More agents & plugins**. Then under **Your agents**, pin the **Product Support** agent and select it from the list.
