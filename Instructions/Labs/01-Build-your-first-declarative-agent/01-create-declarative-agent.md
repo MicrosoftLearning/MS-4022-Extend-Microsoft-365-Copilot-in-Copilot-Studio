@@ -26,7 +26,7 @@ Start by creating a new declarative agent in Copilot Studio. Use generative AI t
 
 1. If prompted to stay signed in, select **Yes**.
 
-1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Submit feedback to Microsoft** dialog, select **Submit** > **Done** to close it.
+1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding.On the **Share feedback before opening the previous experience?** dialog, select **Skip feedback** to close it.
 
 1. If prompted, on the **Welcome to Microsoft Copilot Studio** page, select your country/region and then select **Get Started**.
 
