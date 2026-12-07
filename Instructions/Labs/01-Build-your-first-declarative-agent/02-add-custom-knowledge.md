@@ -33,9 +33,10 @@ Before you can start this exercise, you will need to upload the product-related 
 
 ### Create a SharePoint site
 
-1. In your web browser, navigate to [Microsoft Copilot](https://m365.cloud.microsoft.com) at `https://m365.cloud.microsoft.com` and sign in with the Microsoft 365 account you're using for this lab. 
+1. In your web browser, navigate to [Microsoft Copilot](https://m365.cloud.microsoft.com) at `https://copilot.cloud.microsoft.com` and sign in with the Microsoft 365 account you're using for this lab. 
 
 1. Select the **App Launcher** icon (grid icon) in the top left corner of the page, then select **More Apps**.
+
     ![Screenshot of the M365 apps button in Copilot Chat.](../Media/apps-icon.png)
 
 1. Select **SharePoint** from the catalog of apps.
@@ -52,7 +53,7 @@ Before you can start this exercise, you will need to upload the product-related 
 
 1. On the **Preview site template** page, select **Use template**.
 
-1. On the **Give your site a name** page, enter `Product support`.
+1. On the **Give your site a name** page, enter `Product support` as the site name.
 
    > [!NOTE]
    > If the message **The site address is available with modification** appears, modify the site name until the message indicates that the site address is available. You can accept the suggested modification or create your own.

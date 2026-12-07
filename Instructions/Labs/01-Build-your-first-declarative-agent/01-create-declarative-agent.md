@@ -26,7 +26,7 @@ Start by creating a new declarative agent in Copilot Studio. Use generative AI t
 
 1. If prompted to stay signed in, select **Yes**.
 
-1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Submit feedback to Microsoft** dialog, select **Submit** > **Done** to close it.
+1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Share feedback before opening the previous experience?** dialog, select **Skip feedback** to close it.
 
 1. If prompted, on the **Welcome to Microsoft Copilot Studio** page, select your country/region and then select **Get Started**.
 
@@ -139,14 +139,14 @@ Next, let's test the agent in Microsoft Copilot and validate its functionality i
 
 Following the previous steps, you are currently in the **immersive** agent experience. Notice in the **Agents** section of the pane to the side of the chat interface that **Product Support** is selected as the agent you are currently chatting directly with.
 
-1. Navigate to **Microsoft Copilot** by selecting the **App launcher** (grid icon) in Microsoft Teams, or by opening [Microsoft Copilot](https://m365.cloud.microsoft.com) at `https://m365.cloud.microsoft.com`.
+1. Navigate to **Microsoft Copilot** by selecting the **App launcher** (grid icon) in Microsoft Teams, or by opening [Microsoft Copilot](https://copilot.cloud.microsoft.com) at `https://copilot.cloud.microsoft.com`.
 
 1. Select the **Product Support** agent from the **Agents** section of the left navigation pane.
 
-![Screenshot of the immersive experience with the Product Support agent in Microsoft Copilot.](../Media/product-support-immersive.png)
+   ![Screenshot of the immersive experience with the Product Support agent in Microsoft Copilot.](../Media/product-support-immersive.png)
 
    > [!NOTE]
-   > If the **Product Support** agent is not displayed in the **Agents** section of the left navigation pane, select **More agents**. Then under **Your agents**, pin the **Product Support** agent and select it from the list.
+   > If the **Product Support** agent is not displayed in the **Agents** section of the left navigation pane, select **More agents & plugins**. Then under **Your agents**, pin the **Product Support** agent and select it from the list.
 
 1. In the prompt box, enter `What can you do?` and submit your message.
 
@@ -154,7 +154,7 @@ Following the previous steps, you are currently in the **immersive** agent exper
 
    Continuing in the browser, let's test the **in-context** experience.
 
-1. Above the **Agents** section in the sidebar, select **New chat** to start a new conversation with Microsoft Copilot, exiting your immersive chat with the **Product Support** agent.
+1. Above the **Agents** section in the sidebar, select **New** to start a new conversation with Microsoft Copilot, exiting your immersive chat with the **Product Support** agent.
 
     ![Screenshot of the Copilot button in the sidebar of Microsoft Copilot.](../Media/select-copilot.png)
 

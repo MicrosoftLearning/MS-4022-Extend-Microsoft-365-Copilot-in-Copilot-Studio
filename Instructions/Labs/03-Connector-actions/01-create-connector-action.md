@@ -27,7 +27,7 @@ Create a connector tool using the SharePoint List Folder prebuilt connector and 
 
 1. In your web browser, navigate to [Copilot Studio](https://www.copilotstudio.microsoft.com) at `https://www.copilotstudio.microsoft.com`.
 
-1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Submit feedback to Microsoft** dialog, select **Submit** > **Done** to close it.
+1. Make sure you are in the Copilot Studio classic experience. If you are using the new Copilot Studio experience, select the ellipsis **(…)** next to your account in the lower-left corner, and then select **Open classic experience** before proceeding. On the **Share feedback before opening the previous experience?** dialog, select **Skip feedback** to close it.
 
 1. In the upper-right corner of the page, verify that the Environment Selector shows the environment you created for this lab. If it shows the default environment, select the Environment Selector, then select the environment you created.
 
@@ -77,7 +77,7 @@ Configure the properties of the connector tool for the agent.
 
 1. In the **Value** text box, select your **Product Support** SharePoint site from the drop-down, or select **Enter custom value** and enter the URL in the format `https://DOMAIN.sharepoint.com/sites/ProductSupport`.
 
-1. Next, locate the **File Identifier** input. Set the **Fill using** field to **Custom**.
+1. Next, locate the **File Identifier** input. Set the **Fill using** field to **Custom value**.
 
 1. In the **Value** text box for **File Identifier**, enter `Products`.
 
