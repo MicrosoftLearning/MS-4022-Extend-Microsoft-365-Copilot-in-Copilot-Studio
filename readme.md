@@ -1,3 +1,5 @@
+**This course will be retired on 2026-12-31. Once course is retired, all GitHub repos will be removed. Thank you!**
+
 # Labs: Extend Microsoft 365 Copilot in Copilot Studio
 
 This repo contains exercises and supporting files for Microsoft skilling course **MS-4022: Extend Microsoft 365 Copilot in Copilot Studio**.
